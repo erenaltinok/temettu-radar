@@ -19,7 +19,7 @@ import {
   Save,
   Star
 } from 'lucide-react';
-const lastUpdated = '01.01.2027 00:09'; // Bot burayı otomatik değiştirecek
+const lastUpdated = '02.01.2027 00:32'; // Bot burayı otomatik değiştirecek
 // ============================================================================
 // 📁 src/utils/dateUtils.js
 // ============================================================================
